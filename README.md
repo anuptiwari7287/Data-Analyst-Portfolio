@@ -70,6 +70,9 @@ My current areas of focus include:
 
 ### Project Overview
 Analyzed marketing campaign data to understand campaign effectiveness, return on investment, conversion rates, acquisition costs, and channel performance.
+### Dashboard Preview
+
+![Marketing Dashboard](images/marketing-dashboard.png)
 
 ### Key Analysis Areas
 - Marketing channel performance.
