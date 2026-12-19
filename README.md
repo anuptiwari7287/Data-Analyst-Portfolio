@@ -117,6 +117,7 @@ T-SQL, JOINs, aggregations, subqueries, CTEs, window functions, and relational d
 
 ### Project Overview
 Developed a Power BI dashboard to monitor online bookstore sales, revenue, customer activity, and inventory performance.
+<img width="1416" height="735" alt="Report Dashboard" src="https://github.com/user-attachments/assets/6f4a73a0-b296-4685-9de2-3d89c3c82b05" />
 
 ### Key Analysis Areas
 - Revenue and order KPIs.
@@ -138,6 +139,7 @@ Interactive dashboard development, KPI reporting, data modeling, DAX measures, a
 
 ### Project Overview
 Developed a retail sales dashboard to explore sales performance, product trends, store comparisons, and promotional activity.
+<img width="1740" height="811" alt="Walmart Dashboard" src="https://github.com/user-attachments/assets/a07014b2-e112-4483-97d0-58f173542f93" />
 
 ### Key Analysis Areas
 - Sales performance.
@@ -159,6 +161,7 @@ Retail analytics, data preparation, DAX calculations, interactive reporting, and
 
 ### Project Overview
 Created a healthcare dashboard to explore emergency room activity, patient volume, waiting times, admissions, and referral patterns.
+<img width="1415" height="732" alt="Hospital Dashboard pic" src="https://github.com/user-attachments/assets/eab82457-ee98-4890-a52b-8438a01a708f" />
 
 ### Key Analysis Areas
 - Patient volume and admissions.
@@ -180,6 +183,7 @@ Healthcare analytics, KPI development, dashboard design, data visualization, and
 
 ### Project Overview
 Developed an Excel-based sales report to analyze vehicle sales performance across different categories and business dimensions.
+<img width="1098" height="576" alt="Screenshot 2025-09-13 204721" src="https://github.com/user-attachments/assets/4e201166-92ab-4645-9710-f396504eeafc" />
 
 ### Key Analysis Areas
 - Sales performance.
